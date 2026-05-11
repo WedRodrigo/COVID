@@ -1,0 +1,12 @@
+pandas
+numpy
+torch
+transformers
+datasets
+evaluate
+textblob
+scikit-learn
+joblib
+seaborn
+matplotlib
+deep_translator
